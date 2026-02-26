@@ -108,7 +108,7 @@ export function Navbar() {
             </span>
           </a>
 
-          {/* Desktop Nav Links */
+          {/* Desktop Nav Links */}
           <nav className="hidden md:flex items-center gap-1">
             {navLinks.map((link) =>
               link.hasDropdown ? (
@@ -193,17 +193,8 @@ export function Navbar() {
 
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
-            <div className="flex items-center gap-1.5 text-xs text-slate-500">
-              <span className="relative flex w-2 h-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500" />
-              </span>
-              Available
-            </div>
             <a
-              href="https://cal.com/flutter-your-way/30min"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
               className="px-5 py-2 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition-all duration-200 hover:shadow-lg hover:shadow-blue-600/25 hover:scale-[1.02] whitespace-nowrap"
             >
               Book Free Call

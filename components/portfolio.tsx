@@ -176,9 +176,7 @@ export function Portfolio() {
           className="text-center mt-12"
         >
           <a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 border border-blue-200 px-6 py-3 rounded-full hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-200"
           >
             See All Projects

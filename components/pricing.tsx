@@ -212,9 +212,7 @@ export function Pricing() {
 
                 {/* CTA */}
                 <a
-                  href="https://cal.com/flutter-your-way/30min"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#contact"
                   className={cn(
                     "block w-full text-center py-3.5 rounded-full font-semibold text-sm transition-all duration-200",
                     isRecommended
@@ -238,11 +236,8 @@ export function Pricing() {
         >
           All prices in USD. Custom quotes available for enterprise projects.{" "}
           <a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-600 hover:underline"
-          >
+            href="#contact"
+            className="text-blue-600 hover:underline">
             Talk to us about your budget →
           </a>
         </motion.p>

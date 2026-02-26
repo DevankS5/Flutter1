@@ -190,9 +190,7 @@ export function Services() {
             Need something custom? Let&apos;s talk.
           </p>
           <a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="inline-flex items-center gap-2 px-7 py-3.5 bg-blue-600 text-white rounded-full font-semibold text-sm hover:bg-blue-700 transition-all duration-200 hover:shadow-lg hover:shadow-blue-600/25"
           >
             Discuss Your Project

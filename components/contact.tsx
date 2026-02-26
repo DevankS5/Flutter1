@@ -21,8 +21,8 @@ const contactCards = [
   {
     icon: Mail,
     label: "Email",
-    value: "info@flutteryourway.com",
-    href: "mailto:info@flutteryourway.com",
+    value: "info@flutterbyte.com",
+    href: "mailto:info@flutterbyte.com",
     iconColor: "text-blue-500",
   },
   {
@@ -92,9 +92,7 @@ export function Contact() {
           </motion.p>
 
           <motion.a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

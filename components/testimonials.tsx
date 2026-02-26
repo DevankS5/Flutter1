@@ -42,7 +42,7 @@ const testimonials = [
     initials: "ST",
     color: "from-emerald-600 to-teal-600",
     quote:
-      "From our first call to launch day, FlutterYourWay was exceptional. The app they built exceeded every expectation — beautiful design, smooth performance, delivered ahead of schedule.",
+      "From our first call to launch day, Flutter Byte was exceptional. The app they built exceeded every expectation — beautiful design, smooth performance, delivered ahead of schedule.",
     rating: "5.0",
     stars: 5,
   },
@@ -111,7 +111,7 @@ export function Testimonials() {
 
                 {/* Quote mark */}
                 <div className="text-blue-200 text-7xl font-serif leading-none mb-2 -mt-2">
-                  "
+                  &ldquo;
                 </div>
 
                 <p className="text-lg md:text-xl text-slate-700 leading-relaxed mb-8 italic">

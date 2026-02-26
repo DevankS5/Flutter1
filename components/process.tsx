@@ -125,9 +125,7 @@ export function Process() {
             LET&apos;S TRANSFORM YOUR IDEA INTO REALITY
           </h3>
           <a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="inline-flex items-center gap-2 px-8 py-4 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-all duration-200 hover:shadow-xl hover:shadow-blue-600/30 animate-glow-pulse"
           >
             BOOK A FREE CONSULTATION

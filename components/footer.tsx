@@ -39,7 +39,7 @@ export function Footer() {
             <div className="flex items-center gap-2 mb-4">
               <FlutterBirdIcon />
               <span className="font-semibold text-slate-900 text-[15px]">
-                Flutter<span className="text-blue-600">YourWay</span>
+                Flutter<span className="text-blue-600">Byte</span>
               </span>
             </div>
             <p className="text-sm text-slate-500 leading-relaxed mb-6">
@@ -115,10 +115,10 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:info@flutteryourway.com"
+                  href="mailto:info@flutterbyte.com"
                   className="text-sm text-slate-500 hover:text-blue-600 transition-colors"
                 >
-                  info@flutteryourway.com
+                  info@flutterbyte.com
                 </a>
               </li>
               <li>
@@ -130,9 +130,7 @@ export function Footer() {
 
             <div className="mt-8">
               <a
-                href="https://cal.com/flutter-your-way/30min"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition-all duration-200 hover:shadow-lg hover:shadow-blue-600/25"
               >
                 Book Free Call
@@ -146,7 +144,7 @@ export function Footer() {
       <div className="border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-sm text-slate-500">
-            © 2026 Flutter Your Way. All Rights Reserved.
+            © 2026 Flutter Byte. All Rights Reserved.
           </p>
           <div className="flex items-center gap-4 text-sm text-slate-400">
             <a href="#" className="hover:text-slate-600 transition-colors">Privacy Policy</a>

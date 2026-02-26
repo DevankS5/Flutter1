@@ -164,9 +164,7 @@ export function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
         >
           <motion.a
-            href="https://cal.com/flutter-your-way/30min"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             whileHover={{ scale: 1.03, boxShadow: "0 20px 50px rgba(37,99,235,0.35)" }}
             whileTap={{ scale: 0.98 }}
             className="group flex items-center gap-2 px-8 py-4 bg-blue-600 text-white rounded-full font-semibold text-base shadow-lg shadow-blue-600/25 hover:bg-blue-700 transition-all duration-300 animate-glow-pulse"
