@@ -17,12 +17,12 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Flutter Your Way — Premium Flutter App Development Agency",
+  title: "Flutter Byte — Premium Flutter App Development Agency",
   description:
     "We craft AI-powered Flutter apps that help startups and SMEs move faster and grow smarter. Book a free consultation today.",
   keywords: ["Flutter", "mobile app development", "iOS", "Android", "cross-platform", "startup MVP"],
   openGraph: {
-    title: "Flutter Your Way — Premium Flutter App Development Agency",
+    title: "Flutter Byte — Premium Flutter App Development Agency",
     description: "We craft AI-powered Flutter apps that help startups and SMEs move faster and grow smarter.",
     type: "website",
   },
@@ -34,7 +34,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <body className="antialiased bg-[#FAFBFE] text-slate-900 font-sans">
         <SmoothScroll>
           <CustomCursor />

@@ -104,11 +104,11 @@ export function Navbar() {
               <FlutterBirdIcon />
             </motion.div>
             <span className="font-semibold text-slate-900 text-[15px] tracking-tight">
-              Flutter<span className="text-blue-600">YourWay</span>
+              Flutter<span className="text-blue-600">Byte</span>
             </span>
           </a>
 
-          {/* Desktop Nav Links */}
+          {/* Desktop Nav Links */
           <nav className="hidden md:flex items-center gap-1">
             {navLinks.map((link) =>
               link.hasDropdown ? (
@@ -247,7 +247,7 @@ export function Navbar() {
                 <div className="flex items-center gap-2">
                   <FlutterBirdIcon />
                   <span className="font-semibold text-slate-900">
-                    Flutter<span className="text-blue-600">YourWay</span>
+                    Flutter<span className="text-blue-600">Byte</span>
                   </span>
                 </div>
                 <button
@@ -324,9 +324,7 @@ export function Navbar() {
               {/* CTA */}
               <div className="p-6 border-t border-slate-100">
                 <a
-                  href="https://cal.com/flutter-your-way/30min"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#contact"
                   className="block w-full text-center py-4 bg-blue-600 text-white font-semibold rounded-full hover:bg-blue-700 transition-colors animate-glow-pulse"
                 >
                   Book Free Consultation
